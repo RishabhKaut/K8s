@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+  namespace: k8s-assignment
+
+data:
+  MYSQL_DATABASE: employee_db

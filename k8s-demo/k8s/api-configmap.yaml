@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: app-config
+  namespace: k8s-assignment
+
+data:
+  DB_URL: jdbc:mysql://mysql-service:3306/employee_db
+  DB_USERNAME: root

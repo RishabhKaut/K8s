@@ -1,0 +1,14 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+
+metadata:
+  name: k8s-demo-ingress
+  namespace: k8s-assignment
+
+spec:
+
+  defaultBackend:
+    service:
+      name: api-service
+      port:
+        number: 80
